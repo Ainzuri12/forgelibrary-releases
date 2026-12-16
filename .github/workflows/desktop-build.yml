@@ -1,0 +1,193 @@
+name: Build and Test Private ForgeLibrary Source
+
+on:
+  workflow_dispatch:
+    inputs:
+      source_ref:
+        description: "Private source branch, tag, or commit SHA to build"
+        required: false
+        default: "main"
+
+permissions:
+  contents: read
+
+jobs:
+  frontend:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      DATABASE_URL: postgresql://postgres:postgres@localhost:5432/forgelibrary
+      BETTER_AUTH_SECRET: ci-build-secret-that-is-long-enough-for-better-auth-32chars
+      BETTER_AUTH_URL: http://localhost:3000
+      NEXT_PUBLIC_APP_URL: http://localhost:3000
+    steps:
+      - name: Checkout private source
+        uses: actions/checkout@v4
+        with:
+          repository: Ainzuri12/forgelibrary
+          token: ${{ secrets.FORGELIBRARY_SOURCE_READ_TOKEN }}
+          ref: ${{ inputs.source_ref }}
+          persist-credentials: false
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install frontend dependencies
+        run: npm ci --include=dev
+
+      - name: Typecheck frontend
+        run: npm run typecheck
+
+      - name: Run frontend tests
+        run: npm test
+
+      - name: Build production frontend
+        env:
+          NODE_ENV: production
+        run: npm run build
+
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - platform: ubuntu-latest
+            args: ""
+          - platform: windows-latest
+            args: ""
+          - platform: macos-15
+            args: ""
+    runs-on: ${{ matrix.platform }}
+    timeout-minutes: 60
+    env:
+      DATABASE_URL: postgresql://postgres:postgres@localhost:5432/forgelibrary
+      BETTER_AUTH_SECRET: ci-build-secret-that-is-long-enough-for-better-auth-32chars
+      BETTER_AUTH_URL: http://localhost:3000
+    steps:
+      - name: Checkout private source
+        uses: actions/checkout@v4
+        with:
+          repository: Ainzuri12/forgelibrary
+          token: ${{ secrets.FORGELIBRARY_SOURCE_READ_TOKEN }}
+          ref: ${{ inputs.source_ref }}
+          persist-credentials: false
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install frontend dependencies
+        run: npm ci --include=dev
+
+      - name: Verify TypeScript is installed
+        run: npm ls typescript
+
+      - name: Build frontend
+        env:
+          NODE_ENV: production
+        run: npm run build
+
+      - name: Install desktop dependencies
+        working-directory: desktop
+        run: npm ci --include=dev
+
+      - name: Setup Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Verify macOS runner architecture
+        if: matrix.platform == 'macos-15'
+        run: |
+          set -euo pipefail
+          arch="$(uname -m)"
+          echo "macOS runner architecture: $arch"
+          if [ "$arch" != "arm64" ]; then
+            echo "Expected arm64 macOS runner, got $arch" >&2
+            exit 1
+          fi
+
+      - name: Install Linux dependencies
+        if: matrix.platform == 'ubuntu-latest'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libwebkit2gtk-4.1-dev libgtk-3-dev libayatana-appindicator3-dev librsvg2-dev
+
+      - name: Build Tauri application
+        uses: tauri-apps/tauri-action@v0
+        with:
+          projectPath: desktop
+          tauriScript: npm run tauri
+          args: ${{ matrix.args }}
+
+      - name: Run Rust tests
+        working-directory: desktop/src-tauri
+        run: cargo test --release --locked --verbose
+
+      - name: Smoke test (Linux)
+        if: matrix.platform == 'ubuntu-latest'
+        run: |
+          sudo apt-get install -y xvfb
+          chmod +x desktop/src-tauri/target/release/forgelibrary-desktop
+          xvfb-run -a desktop/src-tauri/target/release/forgelibrary-desktop > /tmp/app.log 2>&1 &
+          APP_PID=$!
+          sleep 20
+          if kill -0 "$APP_PID" 2>/dev/null; then
+            echo "Application started successfully under Xvfb"
+            kill "$APP_PID" || true
+          else
+            echo "Application exited early"
+            cat /tmp/app.log
+            exit 1
+          fi
+
+      - name: Smoke test (macOS)
+        if: matrix.platform == 'macos-15'
+        run: |
+          APP_BIN=$(find desktop/src-tauri/target/release/bundle/macos -type f -path '*/Contents/MacOS/*' -print -quit)
+          if [ -z "$APP_BIN" ]; then
+            echo "Application binary not found"
+            find desktop/src-tauri/target/release/bundle -maxdepth 4 -print
+            exit 1
+          fi
+          "$APP_BIN" > /tmp/app.log 2>&1 &
+          APP_PID=$!
+          sleep 20
+          if kill -0 "$APP_PID" 2>/dev/null; then
+            echo "Application started successfully on macOS"
+            kill "$APP_PID" || true
+          else
+            echo "Application exited early"
+            cat /tmp/app.log
+            exit 1
+          fi
+
+      - name: Smoke test installed app (Windows)
+        if: matrix.platform == 'windows-latest'
+        shell: pwsh
+        run: |
+          $msi = Get-ChildItem -Path desktop/src-tauri/target/release/bundle/msi -Filter *.msi | Select-Object -First 1
+          if (-not $msi) { throw "MSI not found" }
+          Start-Process msiexec.exe -ArgumentList "/i `"$($msi.FullName)`" /qn /norestart" -Wait
+          $exe = Get-ChildItem -Path "C:\Program Files" -Recurse -Filter forgelibrary-desktop.exe -ErrorAction SilentlyContinue | Select-Object -First 1
+          if (-not $exe) { throw "Installed executable not found" }
+          $proc = Start-Process -FilePath $exe.FullName -PassThru
+          Start-Sleep -Seconds 15
+          if ($proc.HasExited) { throw "Application exited early with code $($proc.ExitCode)" }
+          Stop-Process -Id $proc.Id -Force
+
+      - name: Upload build artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: forgelibrary-${{ matrix.platform }}
+          path: |
+            desktop/src-tauri/target/release/bundle/**/*.deb
+            desktop/src-tauri/target/release/bundle/**/*.rpm
+            desktop/src-tauri/target/release/bundle/**/*.msi
+            desktop/src-tauri/target/release/bundle/**/*.exe
+            desktop/src-tauri/target/release/bundle/**/*.dmg
+            desktop/src-tauri/target/release/bundle/**/*.app
+          if-no-files-found: warn
