@@ -1,231 +1,367 @@
-bmFtZTogUmVsZWFzZSBwcmVmbGlnaHQKCm9uOgogIHdvcmtmbG93X2Rpc3BhdGNoOgogICAgaW5w
-dXRzOgogICAgICB2ZXJzaW9uOgogICAgICAgIGRlc2NyaXB0aW9uOiAiVmVyc2lvbiB0byB0ZXN0
-LWJ1aWxkIChkZWZhdWx0cyB0byBwYWNrYWdlLmpzb24gdmVyc2lvbikiCiAgICAgICAgcmVxdWly
-ZWQ6IGZhbHNlCiAgICAgIHNvdXJjZV9yZWY6CiAgICAgICAgZGVzY3JpcHRpb246ICJQcml2YXRl
-IHNvdXJjZSBicmFuY2gsIHRhZywgb3IgY29tbWl0IFNIQSIKICAgICAgICByZXF1aXJlZDogZmFs
-c2UKICAgICAgICBkZWZhdWx0OiAibWFpbiIKCnBlcm1pc3Npb25zOgogIGNvbnRlbnRzOiByZWFk
-Cgpqb2JzOgogIGNvbmZpZ3VyYXRpb246CiAgICBuYW1lOiBDb25maWd1cmF0aW9uIGFuZCBrZXkg
-Y2hlY2tzCiAgICBydW5zLW9uOiB1YnVudHUtbGF0ZXN0CiAgICB0aW1lb3V0LW1pbnV0ZXM6IDIw
-CiAgICBlbnZpcm9ubWVudDogc2lnbmVkLXJlbGVhc2UKICAgIGVudjoKICAgICAgREFUQUJBU0Vf
-VVJMOiBwb3N0Z3Jlc3FsOi8vcG9zdGdyZXM6cG9zdGdyZXNAbG9jYWxob3N0OjU0MzIvZm9yZ2Vs
-aWJyYXJ5CiAgICAgIEJFVFRFUl9BVVRIX1NFQ1JFVDogY2ktYnVpbGQtc2VjcmV0LXRoYXQtaXMt
-bG9uZy1lbm91Z2gtZm9yLWJldHRlci1hdXRoLTMyY2hhcnMKICAgICAgQkVUVEVSX0FVVEhfVVJM
-OiBodHRwOi8vbG9jYWxob3N0OjMwMDAKICAgICAgTkVYVF9QVUJMSUNfQVBQX1VSTDogaHR0cDov
-L2xvY2FsaG9zdDozMDAwCiAgICAgIFRBVVJJX1NJR05JTkdfUFJJVkFURV9LRVk6ICR7eyBzZWNy
-ZXRzLlRBVVJJX1NJR05JTkdfUFJJVkFURV9LRVkgfX0KICAgICAgVEFVUklfU0lHTklOR19QUklW
-QVRFX0tFWV9QQVNTV09SRDogJHt7IHNlY3JldHMuVEFVUklfU0lHTklOR19QUklWQVRFX0tFWV9Q
-QVNTV09SRCB9fQogICAgICBGT1JHRUxJQlJBUllfU09VUkNFX1JFQURfVE9LRU46ICR7eyBzZWNy
-ZXRzLkZPUkdFTElCUkFSWV9TT1VSQ0VfUkVBRF9UT0tFTiB9fQogICAgc3RlcHM6CiAgICAgIC0g
-bmFtZTogQ2hlY2tvdXQgcHJpdmF0ZSBzb3VyY2UKICAgICAgICB1c2VzOiBhY3Rpb25zL2NoZWNr
-b3V0QHY0CiAgICAgICAgd2l0aDoKICAgICAgICAgIHJlcG9zaXRvcnk6IEFpbnp1cmkxMi9mb3Jn
-ZWxpYnJhcnkKICAgICAgICAgIHRva2VuOiAke3sgc2VjcmV0cy5GT1JHRUxJQlJBUllfU09VUkNF
-X1JFQURfVE9LRU4gfX0KICAgICAgICAgIHJlZjogJHt7IGlucHV0cy5zb3VyY2VfcmVmIH19CiAg
-ICAgICAgICBwZXJzaXN0LWNyZWRlbnRpYWxzOiBmYWxzZQoKICAgICAgLSB1c2VzOiBhY3Rpb25z
-L3NldHVwLW5vZGVAdjQKICAgICAgICB3aXRoOgogICAgICAgICAgbm9kZS12ZXJzaW9uOiAyNAog
-ICAgICAgICAgY2FjaGU6IG5wbQoKICAgICAgLSBydW46IG5wbSBjaSAtLWluY2x1ZGU9ZGV2Cgog
-ICAgICAtIG5hbWU6IFR5cGVjaGVjayBmcm9udGVuZAogICAgICAgIHJ1bjogbnBtIHJ1biB0eXBl
-Y2hlY2sKCiAgICAgIC0gbmFtZTogUnVuIGZyb250ZW5kIHRlc3RzCiAgICAgICAgcnVuOiBucG0g
-dGVzdAoKICAgICAgLSBuYW1lOiBCdWlsZCBwcm9kdWN0aW9uIGZyb250ZW5kCiAgICAgICAgZW52
-OgogICAgICAgICAgTk9ERV9FTlY6IHByb2R1Y3Rpb24KICAgICAgICBydW46IG5wbSBydW4gYnVp
-bGQKCiAgICAgIC0gbmFtZTogQ2hlY2sgc2lnbmluZyBzZWNyZXRzICh2YWx1ZXMgbm90IHNob3du
-KQogICAgICAgIHJ1bjogfAogICAgICAgICAgc2V0IC1ldW8gcGlwZWZhaWwKICAgICAgICAgIGlm
-IFsgLXogIiR7VEFVUklfU0lHTklOR19QUklWQVRFX0tFWTotfSIgXTsgdGhlbgogICAgICAgICAg
-ICBlY2hvICJUQVVSSV9TSUdOSU5HX1BSSVZBVEVfS0VZOiBNSVNTSU5HIiA+JjIKICAgICAgICAg
-ICAgZXhpdCAxCiAgICAgICAgICBmaQogICAgICAgICAgaWYgWyAteiAiJHtUQVVSSV9TSUdOSU5H
-X1BSSVZBVEVfS0VZX1BBU1NXT1JEOi19IiBdOyB0aGVuCiAgICAgICAgICAgIGVjaG8gIlRBVVJJ
-X1NJR05JTkdfUFJJVkFURV9LRVlfUEFTU1dPUkQ6IE1JU1NJTkciID4mMgogICAgICAgICAgICBl
-eGl0IDEKICAgICAgICAgIGZpCiAgICAgICAgICBlY2hvICJUQVVSSV9TSUdOSU5HX1BSSVZBVEVf
-S0VZOiBwcmVzZW50IgogICAgICAgICAgZWNobyAiVEFVUklfU0lHTklOR19QUklWQVRFX0tFWV9Q
-QVNTV09SRDogcHJlc2VudCIKCiAgICAgIC0gbmFtZTogVmVyaWZ5IHNpZ25pbmcga2V5IG1hdGNo
-ZXMgZW1iZWRkZWQgcHVibGljIGtleQogICAgICAgIHdvcmtpbmctZGlyZWN0b3J5OiBkZXNrdG9w
-CiAgICAgICAgcnVuOiB8CiAgICAgICAgICBzZXQgLWV1byBwaXBlZmFpbAogICAgICAgICAgcHl0
-aG9uMyAtIDw8J1BZJwogICAgICAgICAgaW1wb3J0IGpzb24sIGJhc2U2NAogICAgICAgICAgZCA9
-IGpzb24ubG9hZChvcGVuKCJzcmMtdGF1cmkvdGF1cmkuY29uZi5qc29uIikpCiAgICAgICAgICBy
-YXcgPSBiYXNlNjQuYjY0ZGVjb2RlKGRbInBsdWdpbnMiXVsidXBkYXRlciJdWyJwdWJrZXkiXSkK
-ICAgICAgICAgIG9wZW4oIi90bXAvcHJlZmxpZ2h0LnB1YiIsICJ3YiIpLndyaXRlKHJhdykKICAg
-ICAgICAgIFBZCiAgICAgICAgICBwcmludGYgJyVzJyAiJHtUQVVSSV9TSUdOSU5HX1BSSVZBVEVf
-S0VZfSIgPiAvdG1wL3ByZWZsaWdodC5rZXkKICAgICAgICAgIGVjaG8gInByZWZsaWdodCBrZXkg
-bWF0Y2ggdGVzdCIgPiAvdG1wL3ByZWZsaWdodC50eHQKICAgICAgICAgIFRBVVJJX1NJR05JTkdf
-UFJJVkFURV9LRVlfUEFTU1dPUkQ9IiR7VEFVUklfU0lHTklOR19QUklWQVRFX0tFWV9QQVNTV09S
-RH0iIFwKICAgICAgICAgICAgVEFVUklfU0lHTklOR19QUklWQVRFX0tFWV9QQVRIPS90bXAvcHJl
-ZmxpZ2h0LmtleSBcCiAgICAgICAgICAgIG5weCB0YXVyaSBzaWduZXIgc2lnbiAvdG1wL3ByZWZs
-aWdodC50eHQKICAgICAgICAgIGJhc2U2NCAtZCAvdG1wL3ByZWZsaWdodC50eHQuc2lnID4gL3Rt
-cC9wcmVmbGlnaHQubWluaXNpZwogICAgICAgICAgZXhwb3J0IFBBVEg9IiRIT01FLy5jYXJnby9i
-aW46JFBBVEgiCiAgICAgICAgICBjYXJnbyBpbnN0YWxsIHJzaWduMgogICAgICAgICAgZXhwb3J0
-IFBBVEg9IiRIT01FLy5jYXJnby9iaW46JFBBVEgiCiAgICAgICAgICByc2lnbiB2ZXJpZnkgLXAg
-L3RtcC9wcmVmbGlnaHQucHViIC14IC90bXAvcHJlZmxpZ2h0Lm1pbmlzaWcgL3RtcC9wcmVmbGln
-aHQudHh0CiAgICAgICAgICBlY2hvICJTaWduaW5nIGtleSBtYXRjaGVzIGVtYmVkZGVkIHB1Ymxp
-YyBrZXkiCgogICAgICAtIG5hbWU6IFZlcmlmeSBzb3VyY2UgcmVwb3NpdG9yeSByZW1haW5zIHBy
-aXZhdGUKICAgICAgICBlbnY6CiAgICAgICAgICBHSF9UT0tFTjogJHt7IHNlY3JldHMuRk9SR0VM
-SUJSQVJZX1NPVVJDRV9SRUFEX1RPS0VOIH19CiAgICAgICAgcnVuOiB8CiAgICAgICAgICBzZXQg
-LWV1byBwaXBlZmFpbAogICAgICAgICAgdmlzPSQoZ2ggcmVwbyB2aWV3IEFpbnp1cmkxMi9mb3Jn
-ZWxpYnJhcnkgLS1qc29uIHZpc2liaWxpdHkgLS1qcSAnLnZpc2liaWxpdHknKQogICAgICAgICAg
-ZWNobyAiU291cmNlIHJlcG9zaXRvcnkgdmlzaWJpbGl0eTogJHZpcyIKICAgICAgICAgIGlmIFsg
-IiR2aXMiICE9ICJwcml2YXRlIiBdOyB0aGVuCiAgICAgICAgICAgIGVjaG8gIlNvdXJjZSByZXBv
-c2l0b3J5IGlzIG5vdCBwcml2YXRlIiA+JjIKICAgICAgICAgICAgZXhpdCAxCiAgICAgICAgICBm
-aQoKICAgICAgLSBuYW1lOiBWZXJpZnkgcmVsZWFzZSByZXBvc2l0b3J5IGRlc3RpbmF0aW9uCiAg
-ICAgICAgZW52OgogICAgICAgICAgR0hfVE9LRU46ICR7eyBzZWNyZXRzLkdJVEhVQl9UT0tFTiB9
-fQogICAgICAgIHJ1bjogfAogICAgICAgICAgc2V0IC1ldW8gcGlwZWZhaWwKICAgICAgICAgIHJl
-cG89JChnaCByZXBvIHZpZXcgIiR7eyBnaXRodWIucmVwb3NpdG9yeSB9fSIgLS1qc29uIG5hbWUs
-dmlzaWJpbGl0eSxvd25lciAtLWpxICcub3duZXIubG9naW4gKyAiLyIgKyAubmFtZSArICIgKCIg
-KyAudmlzaWJpbGl0eSArICIpIicpCiAgICAgICAgICBlY2hvICJSZWxlYXNlIGRlc3RpbmF0aW9u
-OiAkcmVwbyIKICAgICAgICAgIGlmIFsgIiRyZXBvIiAhPSAiQWluenVyaTEyL2ZvcmdlbGlicmFy
-eS1yZWxlYXNlcyAocHVibGljKSIgXTsgdGhlbgogICAgICAgICAgICBlY2hvICJVbmV4cGVjdGVk
-IHJlbGVhc2UgZGVzdGluYXRpb246ICRyZXBvIiA+JjIKICAgICAgICAgICAgZXhpdCAxCiAgICAg
-ICAgICBmaQoKICBidWlsZDoKICAgIG5hbWU6IEJ1aWxkIHNpZ25lZCB1cGRhdGVyIGFydGlmYWN0
-cyAoJHt7IG1hdHJpeC5wbGF0Zm9ybSB9fSkKICAgIG5lZWRzOiBjb25maWd1cmF0aW9uCiAgICBl
-bnZpcm9ubWVudDogc2lnbmVkLXJlbGVhc2UKICAgIHN0cmF0ZWd5OgogICAgICBmYWlsLWZhc3Q6
-IGZhbHNlCiAgICAgIG1hdHJpeDoKICAgICAgICBpbmNsdWRlOgogICAgICAgICAgLSBwbGF0Zm9y
-bTogdWJ1bnR1LWxhdGVzdAogICAgICAgICAgLSBwbGF0Zm9ybTogd2luZG93cy1sYXRlc3QKICAg
-ICAgICAgIC0gcGxhdGZvcm06IG1hY29zLTE1CiAgICBydW5zLW9uOiAke3sgbWF0cml4LnBsYXRm
-b3JtIH19CiAgICB0aW1lb3V0LW1pbnV0ZXM6IDEyMAogICAgZW52OgogICAgICBEQVRBQkFTRV9V
-Ukw6IHBvc3RncmVzcWw6Ly9wb3N0Z3Jlczpwb3N0Z3Jlc0Bsb2NhbGhvc3Q6NTQzMi9mb3JnZWxp
-YnJhcnkKICAgICAgQkVUVEVSX0FVVEhfU0VDUkVUOiBjaS1idWlsZC1zZWNyZXQtdGhhdC1pcy1s
-b25nLWVub3VnaC1mb3ItYmV0dGVyLWF1dGgtMzJjaGFycwogICAgICBCRVRURVJfQVVUSF9VUkw6
-IGh0dHA6Ly9sb2NhbGhvc3Q6MzAwMAogICAgICBUQVVSSV9TSUdOSU5HX1BSSVZBVEVfS0VZOiAk
-e3sgc2VjcmV0cy5UQVVSSV9TSUdOSU5HX1BSSVZBVEVfS0VZIH19CiAgICAgIFRBVVJJX1NJR05J
-TkdfUFJJVkFURV9LRVlfUEFTU1dPUkQ6ICR7eyBzZWNyZXRzLlRBVVJJX1NJR05JTkdfUFJJVkFU
-RV9LRVlfUEFTU1dPUkQgfX0KICAgIHN0ZXBzOgogICAgICAtIG5hbWU6IENoZWNrb3V0IHByaXZh
-dGUgc291cmNlCiAgICAgICAgdXNlczogYWN0aW9ucy9jaGVja291dEB2NAogICAgICAgIHdpdGg6
-CiAgICAgICAgICByZXBvc2l0b3J5OiBBaW56dXJpMTIvZm9yZ2VsaWJyYXJ5CiAgICAgICAgICB0
-b2tlbjogJHt7IHNlY3JldHMuRk9SR0VMSUJSQVJZX1NPVVJDRV9SRUFEX1RPS0VOIH19CiAgICAg
-ICAgICByZWY6ICR7eyBpbnB1dHMuc291cmNlX3JlZiB9fQogICAgICAgICAgcGVyc2lzdC1jcmVk
-ZW50aWFsczogZmFsc2UKCiAgICAgIC0gdXNlczogYWN0aW9ucy9zZXR1cC1ub2RlQHY0CiAgICAg
-ICAgd2l0aDoKICAgICAgICAgIG5vZGUtdmVyc2lvbjogMjQKICAgICAgICAgIGNhY2hlOiBucG0K
-CiAgICAgIC0gcnVuOiBucG0gY2kgLS1pbmNsdWRlPWRldgoKICAgICAgLSBuYW1lOiBCdWlsZCBm
-cm9udGVuZAogICAgICAgIGVudjoKICAgICAgICAgIE5PREVfRU5WOiBwcm9kdWN0aW9uCiAgICAg
-ICAgcnVuOiBucG0gcnVuIGJ1aWxkCgogICAgICAtIHdvcmtpbmctZGlyZWN0b3J5OiBkZXNrdG9w
-CiAgICAgICAgcnVuOiBucG0gY2kgLS1pbmNsdWRlPWRldgoKICAgICAgLSB1c2VzOiBkdG9sbmF5
-L3J1c3QtdG9vbGNoYWluQHN0YWJsZQoKICAgICAgLSBuYW1lOiBWZXJpZnkgbWFjT1MgcnVubmVy
-IGFyY2hpdGVjdHVyZQogICAgICAgIGlmOiBtYXRyaXgucGxhdGZvcm0gPT0gJ21hY29zLTE1Jwog
-ICAgICAgIHJ1bjogfAogICAgICAgICAgc2V0IC1ldW8gcGlwZWZhaWwKICAgICAgICAgIGFyY2g9
-IiQodW5hbWUgLW0pIgogICAgICAgICAgZWNobyAibWFjT1MgcnVubmVyIGFyY2hpdGVjdHVyZTog
-JGFyY2giCiAgICAgICAgICBpZiBbICIkYXJjaCIgIT0gImFybTY0IiBdOyB0aGVuCiAgICAgICAg
-ICAgIGVjaG8gIkV4cGVjdGVkIGFybTY0IG1hY09TIHJ1bm5lciwgZ290ICRhcmNoIiA+JjIKICAg
-ICAgICAgICAgZXhpdCAxCiAgICAgICAgICBmaQoKICAgICAgLSBuYW1lOiBJbnN0YWxsIExpbnV4
-IGRlcGVuZGVuY2llcwogICAgICAgIGlmOiBtYXRyaXgucGxhdGZvcm0gPT0gJ3VidW50dS1sYXRl
-c3QnCiAgICAgICAgcnVuOiB8CiAgICAgICAgICBzdWRvIGFwdC1nZXQgdXBkYXRlCiAgICAgICAg
-ICBzdWRvIGFwdC1nZXQgaW5zdGFsbCAteSBsaWJ3ZWJraXQyZ3RrLTQuMS1kZXYgbGliZ3RrLTMt
-ZGV2IGxpYmF5YXRhbmEtYXBwaW5kaWNhdG9yMy1kZXYgbGlicnN2ZzItZGV2CgogICAgICAtIG5h
-bWU6IFJ1biBSdXN0IHRlc3RzCiAgICAgICAgd29ya2luZy1kaXJlY3Rvcnk6IGRlc2t0b3Avc3Jj
-LXRhdXJpCiAgICAgICAgcnVuOiBjYXJnbyB0ZXN0IC0tcmVsZWFzZSAtLWxvY2tlZCAtLXZlcmJv
-c2UKCiAgICAgIC0gbmFtZTogQnVpbGQgc2lnbmVkIGRlc2t0b3AgYXBwbGljYXRpb24KICAgICAg
-ICB1c2VzOiB0YXVyaS1hcHBzL3RhdXJpLWFjdGlvbkB2MAogICAgICAgIHdpdGg6CiAgICAgICAg
-ICBwcm9qZWN0UGF0aDogZGVza3RvcAogICAgICAgICAgdGF1cmlTY3JpcHQ6IG5wbSBydW4gdGF1
-cmkKICAgICAgICAgIGFyZ3M6ICctLWNvbmZpZyB7ImJ1bmRsZSI6eyJjcmVhdGVVcGRhdGVyQXJ0
-aWZhY3RzIjp0cnVlfX0nCgogICAgICAtIG5hbWU6IFZlcmlmeSB1cGRhdGVyIGFydGlmYWN0cyBh
-bmQgc2lnbmF0dXJlcyBleGlzdAogICAgICAgIHNoZWxsOiBiYXNoCiAgICAgICAgcnVuOiB8CiAg
-ICAgICAgICBzZXQgLWV1byBwaXBlZmFpbAogICAgICAgICAgY291bnQ9JChmaW5kIGRlc2t0b3Av
-c3JjLXRhdXJpL3RhcmdldC9yZWxlYXNlL2J1bmRsZSAtdHlwZSBmIC1uYW1lICcqLnNpZycgfCB3
-YyAtbCkKICAgICAgICAgIGVjaG8gIlNpZ25hdHVyZSBmaWxlczogJGNvdW50IgogICAgICAgICAg
-aWYgWyAiJGNvdW50IiAtbHQgMSBdOyB0aGVuCiAgICAgICAgICAgIGVjaG8gIk5vIHVwZGF0ZXIg
-c2lnbmF0dXJlIGZpbGVzIHByb2R1Y2VkIiA+JjIKICAgICAgICAgICAgZXhpdCAxCiAgICAgICAg
-ICBmaQogICAgICAgICAgZWNobyAiVXBkYXRlciBhcnRpZmFjdHMgc2lnbmVkIgoKICAgICAgLSB1
-c2VzOiBhY3Rpb25zL3VwbG9hZC1hcnRpZmFjdEB2NAogICAgICAgIHdpdGg6CiAgICAgICAgICBu
-YW1lOiBwcmVmbGlnaHQtJHt7IG1hdHJpeC5wbGF0Zm9ybSB9fQogICAgICAgICAgcGF0aDogfAog
-ICAgICAgICAgICBkZXNrdG9wL3NyYy10YXVyaS90YXJnZXQvcmVsZWFzZS9idW5kbGUvKiovKi5z
-aWcKICAgICAgICAgICAgZGVza3RvcC9zcmMtdGF1cmkvdGFyZ2V0L3JlbGVhc2UvYnVuZGxlLyoq
-LyoudGFyLmd6CiAgICAgICAgICAgIGRlc2t0b3Avc3JjLXRhdXJpL3RhcmdldC9yZWxlYXNlL2J1
-bmRsZS8qKi8qLnppcAogICAgICAgICAgICBkZXNrdG9wL3NyYy10YXVyaS90YXJnZXQvcmVsZWFz
-ZS9idW5kbGUvKiovKi5BcHBJbWFnZQogICAgICAgICAgICBkZXNrdG9wL3NyYy10YXVyaS90YXJn
-ZXQvcmVsZWFzZS9idW5kbGUvKiovKi5tc2kKICAgICAgICAgICAgZGVza3RvcC9zcmMtdGF1cmkv
-dGFyZ2V0L3JlbGVhc2UvYnVuZGxlLyoqLyouZXhlCiAgICAgICAgICBpZi1uby1maWxlcy1mb3Vu
-ZDogZXJyb3IKCiAgbWFuaWZlc3Q6CiAgICBuYW1lOiBNYW5pZmVzdCBnZW5lcmF0aW9uIGFuZCB2
-YWxpZGF0aW9uCiAgICBuZWVkczogYnVpbGQKICAgIHJ1bnMtb246IHVidW50dS1sYXRlc3QKICAg
-IHRpbWVvdXQtbWludXRlczogMzAKICAgIHN0ZXBzOgogICAgICAtIG5hbWU6IENoZWNrb3V0IHBy
-aXZhdGUgc291cmNlCiAgICAgICAgdXNlczogYWN0aW9ucy9jaGVja291dEB2NAogICAgICAgIHdp
-dGg6CiAgICAgICAgICByZXBvc2l0b3J5OiBBaW56dXJpMTIvZm9yZ2VsaWJyYXJ5CiAgICAgICAg
-ICB0b2tlbjogJHt7IHNlY3JldHMuRk9SR0VMSUJSQVJZX1NPVVJDRV9SRUFEX1RPS0VOIH19CiAg
-ICAgICAgICByZWY6ICR7eyBpbnB1dHMuc291cmNlX3JlZiB9fQogICAgICAgICAgcGVyc2lzdC1j
-cmVkZW50aWFsczogZmFsc2UKCiAgICAgIC0gdXNlczogYWN0aW9ucy9zZXR1cC1ub2RlQHY0CiAg
-ICAgICAgd2l0aDoKICAgICAgICAgIG5vZGUtdmVyc2lvbjogMjQKICAgICAgICAgIGNhY2hlOiBu
-cG0KCiAgICAgIC0gdXNlczogYWN0aW9ucy9kb3dubG9hZC1hcnRpZmFjdEB2NAogICAgICAgIHdp
-dGg6CiAgICAgICAgICBwYXR0ZXJuOiBwcmVmbGlnaHQtKgogICAgICAgICAgbWVyZ2UtbXVsdGlw
-bGU6IHRydWUKICAgICAgICAgIHBhdGg6IHJlbGVhc2UtYXNzZXRzCgogICAgICAtIG5hbWU6IEZs
-YXR0ZW4gcmVsZWFzZSBhc3NldHMKICAgICAgICBydW46IHwKICAgICAgICAgIHNldCAtZXVvIHBp
-cGVmYWlsCiAgICAgICAgICBta2RpciAtcCByZWxlYXNlLXVwbG9hZAogICAgICAgICAgZmluZCBy
-ZWxlYXNlLWFzc2V0cyAtdHlwZSBmIC1leGVjIGNwIC10IHJlbGVhc2UtdXBsb2FkIHt9ICsKICAg
-ICAgICAgIGVjaG8gIkZsYXR0ZW5lZCAkKGZpbmQgcmVsZWFzZS11cGxvYWQgLXR5cGUgZiB8IHdj
-IC1sKSBmaWxlcyIKCiAgICAgIC0gbmFtZTogSW5zdGFsbCByc2lnbgogICAgICAgIHJ1bjogfAog
-ICAgICAgICAgZXhwb3J0IFBBVEg9IiRIT01FLy5jYXJnby9iaW46JFBBVEgiCiAgICAgICAgICBp
-ZiAhIGNvbW1hbmQgLXYgcnNpZ24gPi9kZXYvbnVsbCAyPiYxOyB0aGVuCiAgICAgICAgICAgIGN1
-cmwgaHR0cHM6Ly9zaC5ydXN0dXAucnMgLXNTZiB8IHNoIC1zIC0tIC15CiAgICAgICAgICAgIHNv
-dXJjZSAiJEhPTUUvLmNhcmdvL2VudiIKICAgICAgICAgICAgY2FyZ28gaW5zdGFsbCByc2lnbjIK
-ICAgICAgICAgIGZpCiAgICAgICAgICBlY2hvICIkSE9NRS8uY2FyZ28vYmluIiA+PiAiJEdJVEhV
-Ql9QQVRIIgoKICAgICAgLSBuYW1lOiBWZXJpZnkgZW1iZWRkZWQgcHVibGljIGtleQogICAgICAg
-IHJ1bjogfAogICAgICAgICAgc2V0IC1ldW8gcGlwZWZhaWwKICAgICAgICAgIHB5dGhvbjMgLSA8
-PCdQWScKICAgICAgICAgIGltcG9ydCBqc29uLCBiYXNlNjQKICAgICAgICAgIGQgPSBqc29uLmxv
-YWQob3BlbigiZGVza3RvcC9zcmMtdGF1cmkvdGF1cmkuY29uZi5qc29uIikpCiAgICAgICAgICBy
-YXcgPSBiYXNlNjQuYjY0ZGVjb2RlKGRbInBsdWdpbnMiXVsidXBkYXRlciJdWyJwdWJrZXkiXSkK
-ICAgICAgICAgIG9wZW4oIi90bXAvcHJlZmxpZ2h0LnB1YiIsICJ3YiIpLndyaXRlKHJhdykKICAg
-ICAgICAgIFBZCiAgICAgICAgICBlY2hvICJFbWJlZGRlZCBwdWJsaWMga2V5IHdyaXR0ZW4iCgog
-ICAgICAtIG5hbWU6IFZlcmlmeSBhbGwgYXJ0aWZhY3Qgc2lnbmF0dXJlcwogICAgICAgIHJ1bjog
-fAogICAgICAgICAgc2V0IC1ldW8gcGlwZWZhaWwKICAgICAgICAgIGZhaWw9MAogICAgICAgICAg
-Zm9yIHNpZyBpbiAkKGZpbmQgcmVsZWFzZS11cGxvYWQgLXR5cGUgZiAtbmFtZSAnKi5zaWcnKTsg
-ZG8KICAgICAgICAgICAgZmlsZT0iJHtzaWclLnNpZ30iCiAgICAgICAgICAgIGlmIFsgISAtZiAi
-JGZpbGUiIF07IHRoZW4KICAgICAgICAgICAgICBlY2hvICJNaXNzaW5nIGZpbGUgZm9yIHNpZ25h
-dHVyZTogJHNpZyIgPiYyCiAgICAgICAgICAgICAgZmFpbD0xCiAgICAgICAgICAgICAgY29udGlu
-dWUKICAgICAgICAgICAgZmkKICAgICAgICAgICAgYmFzZTY0IC1kICIkc2lnIiA+ICIke3NpZ30u
-bWluaXNpZyIgMj4vZGV2L251bGwgfHwgeyBlY2hvICJJbnZhbGlkIHNpZ25hdHVyZSBlbmNvZGlu
-ZzogJHNpZyIgPiYyOyBmYWlsPTE7IGNvbnRpbnVlOyB9CiAgICAgICAgICAgIGlmIHJzaWduIHZl
-cmlmeSAtcCAvdG1wL3ByZWZsaWdodC5wdWIgLXggIiR7c2lnfS5taW5pc2lnIiAiJGZpbGUiID4v
-ZGV2L251bGwgMj4mMTsgdGhlbgogICAgICAgICAgICAgIGVjaG8gIk9LOiAkKGJhc2VuYW1lICIk
-ZmlsZSIpIgogICAgICAgICAgICBlbHNlCiAgICAgICAgICAgICAgZWNobyAiRkFJTDogJChiYXNl
-bmFtZSAiJGZpbGUiKSIgPiYyCiAgICAgICAgICAgICAgZmFpbD0xCiAgICAgICAgICAgIGZpCiAg
-ICAgICAgICBkb25lCiAgICAgICAgICBpZiBbICIkZmFpbCIgLW5lIDAgXTsgdGhlbiBleGl0IDE7
-IGZpCiAgICAgICAgICBlY2hvICJBbGwgYXJ0aWZhY3Qgc2lnbmF0dXJlcyB2ZXJpZmllZCIKCiAg
-ICAgIC0gbmFtZTogRGV0ZXJtaW5lIHZlcnNpb24KICAgICAgICBydW46IHwKICAgICAgICAgIHNl
-dCAtZXVvIHBpcGVmYWlsCiAgICAgICAgICBpZiBbIC1uICIke3sgZ2l0aHViLmV2ZW50LmlucHV0
-cy52ZXJzaW9uIH19IiBdOyB0aGVuCiAgICAgICAgICAgIHZlcnNpb249IiR7eyBnaXRodWIuZXZl
-bnQuaW5wdXRzLnZlcnNpb24gfX0iCiAgICAgICAgICBlbHNlCiAgICAgICAgICAgIHZlcnNpb249
-IiQobm9kZSAtcCAicmVxdWlyZSgnLi9wYWNrYWdlLmpzb24nKS52ZXJzaW9uIikiCiAgICAgICAg
-ICBmaQogICAgICAgICAgaWYgW1sgISAiJHZlcnNpb24iID1+IF5bMC05XStcLlswLTldK1wuWzAt
-OV0rKFstLitdWzAtOUEtWmEtei4tXSspPyQgXV07IHRoZW4KICAgICAgICAgICAgZWNobyAiSW52
-YWxpZCB2ZXJzaW9uOiAkdmVyc2lvbiIgPiYyCiAgICAgICAgICAgIGV4aXQgMQogICAgICAgICAg
-ZmkKICAgICAgICAgIGVjaG8gIlZFUlNJT049JHZlcnNpb24iID4+ICIkR0lUSFVCX0VOViIKICAg
-ICAgICAgIGVjaG8gIlRBRz12JHZlcnNpb24iID4+ICIkR0lUSFVCX0VOViIKICAgICAgICAgIGVj
-aG8gIlByZWZsaWdodCB2ZXJzaW9uOiAkdmVyc2lvbiIKCiAgICAgIC0gbmFtZTogUHJlcGFyZSBw
-cmVmbGlnaHQgcmVsZWFzZSBub3RlcwogICAgICAgIHJ1bjogfAogICAgICAgICAgc2V0IC1ldW8g
-cGlwZWZhaWwKICAgICAgICAgIG1rZGlyIC1wIHJlbGVhc2Utbm90ZXMKICAgICAgICAgIGlmIFsg
-ISAtcyAicmVsZWFzZS1ub3Rlcy8ke1ZFUlNJT059Lm1kIiBdOyB0aGVuCiAgICAgICAgICAgIHsK
-ICAgICAgICAgICAgICBlY2hvICJWZXJzaW9uOiAke1ZFUlNJT059IgogICAgICAgICAgICAgIGVj
-aG8gIiIKICAgICAgICAgICAgICBlY2hvICJOZXcgRmVhdHVyZXM6IgogICAgICAgICAgICAgIGVj
-aG8gIi0gUHJlZmxpZ2h0IHZhbGlkYXRpb24gYnVpbGQgKG5vdCBhIHJlbGVhc2UpLiIKICAgICAg
-ICAgICAgICBlY2hvICIiCiAgICAgICAgICAgICAgZWNobyAiSW1wcm92ZW1lbnRzOiIKICAgICAg
-ICAgICAgICBlY2hvICItIE5vbmUuIgogICAgICAgICAgICAgIGVjaG8gIiIKICAgICAgICAgICAg
-ICBlY2hvICJCdWcgRml4ZXM6IgogICAgICAgICAgICAgIGVjaG8gIi0gTm9uZS4iCiAgICAgICAg
-ICAgICAgZWNobyAiIgogICAgICAgICAgICAgIGVjaG8gIlNlY3VyaXR5OiIKICAgICAgICAgICAg
-ICBlY2hvICItIFNpZ25lZCB1cGRhdGVyIHByZWZsaWdodCBvbmx5OyBubyByZWxlYXNlIHB1Ymxp
-c2hlZC4iCiAgICAgICAgICAgIH0gPiAicmVsZWFzZS1ub3Rlcy8ke1ZFUlNJT059Lm1kIgogICAg
-ICAgICAgICBlY2hvICJDcmVhdGVkIHRlbXBvcmFyeSBwcmVmbGlnaHQgcmVsZWFzZSBub3RlcyBm
-b3IgJHtWRVJTSU9OfSIKICAgICAgICAgIGVsc2UKICAgICAgICAgICAgZWNobyAiVXNpbmcgZXhp
-c3RpbmcgcmVsZWFzZSBub3RlcyBmb3IgJHtWRVJTSU9OfSIKICAgICAgICAgIGZpCgogICAgICAt
-IG5hbWU6IEdlbmVyYXRlIHVwZGF0ZXIgbWFuaWZlc3QKICAgICAgICBydW46IHwKICAgICAgICAg
-IHNldCAtZXVvIHBpcGVmYWlsCiAgICAgICAgICBub2RlIHNjcmlwdHMvZ2VuZXJhdGUtdXBkYXRl
-LW1hbmlmZXN0Lm1qcyBcCiAgICAgICAgICAgIC0tdmVyc2lvbiAiJFZFUlNJT04iIFwKICAgICAg
-ICAgICAgLS10YWcgIiRUQUciIFwKICAgICAgICAgICAgLS1hc3NldHMtZGlyIHJlbGVhc2UtdXBs
-b2FkIFwKICAgICAgICAgICAgLS1iYXNlLXVybCAiaHR0cHM6Ly9naXRodWIuY29tL0Fpbnp1cmkx
-Mi9mb3JnZWxpYnJhcnktcmVsZWFzZXMvcmVsZWFzZXMvZG93bmxvYWQiIFwKICAgICAgICAgICAg
-LS1ub3Rlcy1maWxlICJyZWxlYXNlLW5vdGVzLyR7VkVSU0lPTn0ubWQiIFwKICAgICAgICAgICAg
-LS1vdXRwdXQgcmVsZWFzZS11cGxvYWQvbGF0ZXN0Lmpzb24gXAogICAgICAgICAgICAtLXJlcXVp
-cmUtcGxhdGZvcm1zICJsaW51eC14ODZfNjQsd2luZG93cy14ODZfNjQsZGFyd2luLWFhcmNoNjQi
-CgogICAgICAtIG5hbWU6IFZhbGlkYXRlIHVwZGF0ZXIgbWFuaWZlc3QKICAgICAgICBydW46IHwK
-ICAgICAgICAgIHNldCAtZXVvIHBpcGVmYWlsCiAgICAgICAgICBub2RlIHNjcmlwdHMvZ2VuZXJh
-dGUtdXBkYXRlLW1hbmlmZXN0Lm1qcyBcCiAgICAgICAgICAgIC0tdmFsaWRhdGUgXAogICAgICAg
-ICAgICAtLW1hbmlmZXN0IHJlbGVhc2UtdXBsb2FkL2xhdGVzdC5qc29uIFwKICAgICAgICAgICAg
-LS1yZXF1aXJlLXBsYXRmb3JtcyAibGludXgteDg2XzY0LHdpbmRvd3MteDg2XzY0LGRhcndpbi1h
-YXJjaDY0IgogICAgICAgICAgZWNobyAiTWFuaWZlc3QgdmFsaWRhdGlvbiBwYXNzZWQiCgogICAg
-ICAtIG5hbWU6IFZlcmlmeSBtYWNPUyB1cGRhdGVyIGFydGlmYWN0IGlzIHByZXNlbnQKICAgICAg
-ICBydW46IHwKICAgICAgICAgIHNldCAtZXVvIHBpcGVmYWlsCiAgICAgICAgICBpZiAhIGZpbmQg
-cmVsZWFzZS11cGxvYWQgLXR5cGUgZiAtbmFtZSAnKi5hcHAudGFyLmd6JyB8IGdyZXAgLXEgLjsg
-dGhlbgogICAgICAgICAgICBlY2hvICJObyBtYWNPUyB1cGRhdGVyIGFydGlmYWN0IHByb2R1Y2Vk
-OyBtYWNPUyBidWlsZCBkaWQgbm90IHJ1biBvciBmYWlsZWQiID4mMgogICAgICAgICAgICBleGl0
-IDEKICAgICAgICAgIGZpCiAgICAgICAgICBpZiAhIGZpbmQgcmVsZWFzZS11cGxvYWQgLXR5cGUg
-ZiAtbmFtZSAnKi5hcHAudGFyLmd6LnNpZycgfCBncmVwIC1xIC47IHRoZW4KICAgICAgICAgICAg
-ZWNobyAiTm8gbWFjT1MgdXBkYXRlciBzaWduYXR1cmUgcHJvZHVjZWQiID4mMgogICAgICAgICAg
-ICBleGl0IDEKICAgICAgICAgIGZpCiAgICAgICAgICBlY2hvICJtYWNPUyB1cGRhdGVyIGFydGlm
-YWN0IGFuZCBzaWduYXR1cmUgcHJlc2VudCIKCiAgICAgIC0gbmFtZTogQ29uZmlybSBubyBwdWJs
-aWNhdGlvbiBvY2N1cnJlZAogICAgICAgIHJ1bjogfAogICAgICAgICAgZWNobyAiUHJlZmxpZ2h0
-IGNvbXBsZXRlLiBObyBHaXRIdWIgcmVsZWFzZSwgdGFnLCBvciBwdWJsaWMgYXJ0aWZhY3Qgd2Fz
-IHB1Ymxpc2hlZC4iCiAgICAgICAgICBlY2hvICJQUkVGTElHSFQgUEFTU0VEIOKAlCBSRUFEWSBG
-T1IgT1dORVItQVBQUk9WRUQgVEVTVCBSRUxFQVNFIg==
+name: Release preflight
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Version to test-build (defaults to package.json version)"
+        required: false
+      source_ref:
+        description: "Private source branch, tag, or commit SHA"
+        required: false
+        default: "main"
+
+permissions:
+  contents: read
+
+jobs:
+  configuration:
+    name: Configuration and key checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment: signed-release
+    env:
+      DATABASE_URL: postgresql://postgres:postgres@localhost:5432/forgelibrary
+      BETTER_AUTH_SECRET: ci-build-secret-that-is-long-enough-for-better-auth-32chars
+      BETTER_AUTH_URL: http://localhost:3000
+      NEXT_PUBLIC_APP_URL: http://localhost:3000
+      TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
+      TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
+      FORGELIBRARY_SOURCE_READ_TOKEN: ${{ secrets.FORGELIBRARY_SOURCE_READ_TOKEN }}
+    steps:
+      - name: Checkout private source
+        uses: actions/checkout@v4
+        with:
+          repository: Ainzuri12/forgelibrary
+          token: ${{ secrets.FORGELIBRARY_SOURCE_READ_TOKEN }}
+          ref: ${{ inputs.source_ref }}
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci --include=dev
+
+      - name: Typecheck frontend
+        run: npm run typecheck
+
+      - name: Run frontend tests
+        run: npm test
+
+      - name: Build production frontend
+        env:
+          NODE_ENV: production
+        run: npm run build
+
+      - name: Check signing secrets (values not shown)
+        run: |
+          set -euo pipefail
+          if [ -z "${TAURI_SIGNING_PRIVATE_KEY:-}" ]; then
+            echo "TAURI_SIGNING_PRIVATE_KEY: MISSING" >&2
+            exit 1
+          fi
+          if [ -z "${TAURI_SIGNING_PRIVATE_KEY_PASSWORD:-}" ]; then
+            echo "TAURI_SIGNING_PRIVATE_KEY_PASSWORD: MISSING" >&2
+            exit 1
+          fi
+          echo "TAURI_SIGNING_PRIVATE_KEY: present"
+          echo "TAURI_SIGNING_PRIVATE_KEY_PASSWORD: present"
+
+      - name: Verify signing key matches embedded public key
+        working-directory: desktop
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json, base64
+          d = json.load(open("src-tauri/tauri.conf.json"))
+          raw = base64.b64decode(d["plugins"]["updater"]["pubkey"])
+          open("/tmp/preflight.pub", "wb").write(raw)
+          PY
+          printf '%s' "${TAURI_SIGNING_PRIVATE_KEY}" > /tmp/preflight.key
+          echo "preflight key match test" > /tmp/preflight.txt
+          TAURI_SIGNING_PRIVATE_KEY_PASSWORD="${TAURI_SIGNING_PRIVATE_KEY_PASSWORD}" \
+            npx tauri signer sign /tmp/preflight.txt
+          base64 -d /tmp/preflight.txt.sig > /tmp/preflight.minisig
+          export PATH="$HOME/.cargo/bin:$PATH"
+          cargo install rsign2
+          export PATH="$HOME/.cargo/bin:$PATH"
+          rsign verify -p /tmp/preflight.pub -x /tmp/preflight.minisig /tmp/preflight.txt
+          echo "Signing key matches embedded public key"
+
+      - name: Verify source repository remains private
+        env:
+          GH_TOKEN: ${{ secrets.FORGELIBRARY_SOURCE_READ_TOKEN }}
+        run: |
+          set -euo pipefail
+          vis=$(gh repo view Ainzuri12/forgelibrary --json visibility --jq '.visibility')
+          echo "Source repository visibility: $vis"
+          if [ "$vis" != "private" ]; then
+            echo "Source repository is not private" >&2
+            exit 1
+          fi
+
+      - name: Verify release repository destination
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          repo=$(gh repo view "${{ github.repository }}" --json name,visibility,owner --jq '.owner.login + "/" + .name + " (" + .visibility + ")"')
+          echo "Release destination: $repo"
+          if [ "$repo" != "Ainzuri12/forgelibrary-releases (public)" ]; then
+            echo "Unexpected release destination: $repo" >&2
+            exit 1
+          fi
+
+  build:
+    name: Build signed updater artifacts (${{ matrix.platform }})
+    needs: configuration
+    environment: signed-release
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - platform: ubuntu-latest
+          - platform: windows-latest
+          - platform: macos-15
+    runs-on: ${{ matrix.platform }}
+    timeout-minutes: 120
+    env:
+      DATABASE_URL: postgresql://postgres:postgres@localhost:5432/forgelibrary
+      BETTER_AUTH_SECRET: ci-build-secret-that-is-long-enough-for-better-auth-32chars
+      BETTER_AUTH_URL: http://localhost:3000
+      TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
+      TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
+    steps:
+      - name: Checkout private source
+        uses: actions/checkout@v4
+        with:
+          repository: Ainzuri12/forgelibrary
+          token: ${{ secrets.FORGELIBRARY_SOURCE_READ_TOKEN }}
+          ref: ${{ inputs.source_ref }}
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci --include=dev
+
+      - name: Build frontend
+        env:
+          NODE_ENV: production
+        run: npm run build
+
+      - working-directory: desktop
+        run: npm ci --include=dev
+
+      - uses: dtolnay/rust-toolchain@stable
+
+      - name: Verify macOS runner architecture
+        if: matrix.platform == 'macos-15'
+        run: |
+          set -euo pipefail
+          arch="$(uname -m)"
+          echo "macOS runner architecture: $arch"
+          if [ "$arch" != "arm64" ]; then
+            echo "Expected arm64 macOS runner, got $arch" >&2
+            exit 1
+          fi
+
+      - name: Install Linux dependencies
+        if: matrix.platform == 'ubuntu-latest'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libwebkit2gtk-4.1-dev libgtk-3-dev libayatana-appindicator3-dev librsvg2-dev
+
+      - name: Run Rust tests
+        working-directory: desktop/src-tauri
+        run: cargo test --release --locked --verbose
+
+      - name: Build signed desktop application
+        uses: tauri-apps/tauri-action@v0
+        with:
+          projectPath: desktop
+          tauriScript: npm run tauri
+          args: '--config {"bundle":{"createUpdaterArtifacts":true}}'
+
+      - name: Verify updater artifacts and signatures exist
+        shell: bash
+        run: |
+          set -euo pipefail
+          count=$(find desktop/src-tauri/target/release/bundle -type f -name '*.sig' | wc -l)
+          echo "Signature files: $count"
+          if [ "$count" -lt 1 ]; then
+            echo "No updater signature files produced" >&2
+            exit 1
+          fi
+          echo "Updater artifacts signed"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: preflight-${{ matrix.platform }}
+          path: |
+            desktop/src-tauri/target/release/bundle/**/*.sig
+            desktop/src-tauri/target/release/bundle/**/*.tar.gz
+            desktop/src-tauri/target/release/bundle/**/*.zip
+            desktop/src-tauri/target/release/bundle/**/*.AppImage
+            desktop/src-tauri/target/release/bundle/**/*.msi
+            desktop/src-tauri/target/release/bundle/**/*.exe
+          if-no-files-found: error
+
+  manifest:
+    name: Manifest generation and validation
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout private source
+        uses: actions/checkout@v4
+        with:
+          repository: Ainzuri12/forgelibrary
+          token: ${{ secrets.FORGELIBRARY_SOURCE_READ_TOKEN }}
+          ref: ${{ inputs.source_ref }}
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: preflight-*
+          merge-multiple: true
+          path: release-assets
+
+      - name: Flatten release assets
+        run: |
+          set -euo pipefail
+          mkdir -p release-upload
+          find release-assets -type f -exec cp -t release-upload {} +
+          echo "Flattened $(find release-upload -type f | wc -l) files"
+
+      - name: Install rsign
+        run: |
+          export PATH="$HOME/.cargo/bin:$PATH"
+          if ! command -v rsign >/dev/null 2>&1; then
+            curl https://sh.rustup.rs -sSf | sh -s -- -y
+            source "$HOME/.cargo/env"
+            cargo install rsign2
+          fi
+          echo "$HOME/.cargo/bin" >> "$GITHUB_PATH"
+
+      - name: Verify embedded public key
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json, base64
+          d = json.load(open("desktop/src-tauri/tauri.conf.json"))
+          raw = base64.b64decode(d["plugins"]["updater"]["pubkey"])
+          open("/tmp/preflight.pub", "wb").write(raw)
+          PY
+          echo "Embedded public key written"
+
+      - name: Verify all artifact signatures
+        run: |
+          set -euo pipefail
+          fail=0
+          for sig in $(find release-upload -type f -name '*.sig'); do
+            file="${sig%.sig}"
+            if [ ! -f "$file" ]; then
+              echo "Missing file for signature: $sig" >&2
+              fail=1
+              continue
+            fi
+            base64 -d "$sig" > "${sig}.minisig" 2>/dev/null || { echo "Invalid signature encoding: $sig" >&2; fail=1; continue; }
+            if rsign verify -p /tmp/preflight.pub -x "${sig}.minisig" "$file" >/dev/null 2>&1; then
+              echo "OK: $(basename "$file")"
+            else
+              echo "FAIL: $(basename "$file")" >&2
+              fail=1
+            fi
+          done
+          if [ "$fail" -ne 0 ]; then exit 1; fi
+          echo "All artifact signatures verified"
+
+      - name: Determine version
+        run: |
+          set -euo pipefail
+          if [ -n "${{ github.event.inputs.version }}" ]; then
+            version="${{ github.event.inputs.version }}"
+          else
+            version="$(node -p "require('./package.json').version")"
+          fi
+          if [[ ! "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+([-+].*)?$ ]]; then
+            echo "Invalid version: $version" >&2
+            exit 1
+          fi
+          echo "VERSION=$version" >> "$GITHUB_ENV"
+          echo "TAG=v$version" >> "$GITHUB_ENV"
+          echo "Preflight version: $version"
+
+      - name: Prepare preflight release notes
+        run: |
+          set -euo pipefail
+          mkdir -p release-notes
+          if [ ! -s "release-notes/${VERSION}.md" ]; then
+            {
+              echo "Version: ${VERSION}"
+              echo ""
+              echo "New Features:"
+              echo "- Preflight validation build (not a release)."
+              echo ""
+              echo "Improvements:"
+              echo "- None."
+              echo ""
+              echo "Bug Fixes:"
+              echo "- None."
+              echo ""
+              echo "Security:"
+              echo "- Signed updater preflight only; no release published."
+            } > "release-notes/${VERSION}.md"
+            echo "Created temporary preflight release notes for ${VERSION}"
+          else
+            echo "Using existing release notes for ${VERSION}"
+          fi
+
+      - name: Generate updater manifest
+        run: |
+          set -euo pipefail
+          node scripts/generate-update-manifest.mjs \
+            --version "$VERSION" \
+            --tag "$TAG" \
+            --assets-dir release-upload \
+            --base-url "https://github.com/Ainzuri12/forgelibrary-releases/releases/download" \
+            --notes-file "release-notes/${VERSION}.md" \
+            --output release-upload/latest.json \
+            --require-platforms "linux-x86_64,windows-x86_64,darwin-aarch64"
+
+      - name: Validate updater manifest
+        run: |
+          set -euo pipefail
+          node scripts/generate-update-manifest.mjs \
+            --validate \
+            --manifest release-upload/latest.json \
+            --require-platforms "linux-x86_64,windows-x86_64,darwin-aarch64"
+          echo "Manifest validation passed"
+
+      - name: Verify macOS updater artifact is present
+        run: |
+          set -euo pipefail
+          if ! find release-upload -type f -name '*.app.tar.gz' | grep -q .; then
+            echo "No macOS updater artifact produced; macOS build did not run or failed" >&2
+            exit 1
+          fi
+          if ! find release-upload -type f -name '*.app.tar.gz.sig' | grep -q .; then
+            echo "No macOS updater signature produced; macOS build did not run or failed" >&2
+            exit 1
+          fi
+          echo "macOS updater artifact and signature present"
+
+      - name: Confirm no publication occurs
+        run: |
+          echo "Preflight complete. No GitHub release, tag, or public artifact was published."
+          echo "PREFLIGHT PASSED – READY FOR OWNER-APPROVED TEST RELEASE"
