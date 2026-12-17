@@ -118,9 +118,12 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
-          repo=$(gh repo view "${{ github.repository }}" --json name,visibility,owner --jq '.owner.login + "/" + .name + " (" + .visibility + ")"')
+          if ! repo=$(gh api repos/Ainzuri12/forgelibrary-releases --jq '.full_name + " " + (.private | tostring)'); then
+            echo "Failed to query release repository" >&2
+            exit 1
+          fi
           echo "Release destination: $repo"
-          if [ "$repo" != "Ainzuri12/forgelibrary-releases (public)" ]; then
+          if [ "$repo" != "Ainzuri12/forgelibrary-releases false" ]; then
             echo "Unexpected release destination: $repo" >&2
             exit 1
           fi
