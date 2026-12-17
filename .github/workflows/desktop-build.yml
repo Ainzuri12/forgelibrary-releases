@@ -169,12 +169,17 @@ jobs:
         if: matrix.platform == 'windows-latest'
         shell: pwsh
         run: |
-          $msi = Get-ChildItem -Path desktop/src-tauri/target/release/bundle/msi -Filter *.msi | Select-Object -First 1
-          if (-not $msi) { throw "MSI not found" }
-          Start-Process msiexec.exe -ArgumentList "/i `"$($msi.FullName)`" /qn /norestart" -Wait
-          $exe = Get-ChildItem -Path "C:\Program Files" -Recurse -Filter forgelibrary-desktop.exe -ErrorAction SilentlyContinue | Select-Object -First 1
-          if (-not $exe) { throw "Installed executable not found" }
-          $proc = Start-Process -FilePath $exe.FullName -PassThru
+          $installer = Get-ChildItem -Path desktop/src-tauri/target/release/bundle/nsis -Filter *.exe | Select-Object -First 1
+          if (-not $installer) { throw "NSIS installer not found" }
+          Start-Process -FilePath $installer.FullName -ArgumentList "/S" -Wait
+          # tauri.conf.json sets bundle.targets to "all" with no bundle.windows overrides,
+          # so NSIS uses its default currentUser install mode and installs to
+          # $env:LOCALAPPDATA\ForgeLibrary (productName) with the Cargo binary name.
+          $expected = Join-Path $env:LOCALAPPDATA "ForgeLibrary\forgelibrary-desktop.exe"
+          if (-not (Test-Path -LiteralPath $expected)) {
+            throw "Installed executable not found at expected path: $expected"
+          }
+          $proc = Start-Process -FilePath $expected -PassThru
           Start-Sleep -Seconds 15
           if ($proc.HasExited) { throw "Application exited early with code $($proc.ExitCode)" }
           Stop-Process -Id $proc.Id -Force
@@ -188,6 +193,7 @@ jobs:
             desktop/src-tauri/target/release/bundle/**/*.rpm
             desktop/src-tauri/target/release/bundle/**/*.msi
             desktop/src-tauri/target/release/bundle/**/*.exe
+            desktop/src-tauri/target/release/bundle/**/*.AppImage
             desktop/src-tauri/target/release/bundle/**/*.dmg
             desktop/src-tauri/target/release/bundle/**/*.app
           if-no-files-found: warn
