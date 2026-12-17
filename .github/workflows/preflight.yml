@@ -69,6 +69,14 @@ jobs:
           echo "TAURI_SIGNING_PRIVATE_KEY: present"
           echo "TAURI_SIGNING_PRIVATE_KEY_PASSWORD: present"
 
+      - name: Install desktop dependencies
+        working-directory: desktop
+        run: npm ci --include=dev
+
+      - name: Verify Tauri CLI is available
+        working-directory: desktop
+        run: npx tauri --version
+
       - name: Verify signing key matches embedded public key
         working-directory: desktop
         run: |
