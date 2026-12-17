@@ -217,7 +217,10 @@ jobs:
         with:
           name: preflight-${{ matrix.platform }}
           path: |
-            desktop/src-tauri/target/release/bundle/**/*.sig
+            desktop/src-tauri/target/release/bundle/**/*.AppImage.sig
+            desktop/src-tauri/target/release/bundle/**/*-setup.exe.sig
+            desktop/src-tauri/target/release/bundle/**/*.app.tar.gz.sig
+            desktop/src-tauri/target/release/bundle/**/*.msi.sig
             desktop/src-tauri/target/release/bundle/**/*.tar.gz
             desktop/src-tauri/target/release/bundle/**/*.zip
             desktop/src-tauri/target/release/bundle/**/*.AppImage
@@ -294,6 +297,12 @@ jobs:
               echo "OK: $(basename "$file")"
             else
               echo "FAIL: $(basename "$file")" >&2
+              fail=1
+            fi
+          done
+          for pattern in '*.AppImage.sig' '*-setup.exe.sig' '*.app.tar.gz.sig'; do
+            if ! find release-upload -type f -name "$pattern" | grep -q .; then
+              echo "Missing required updater signature: $pattern" >&2
               fail=1
             fi
           done
