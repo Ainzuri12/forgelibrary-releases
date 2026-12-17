@@ -103,9 +103,12 @@ jobs:
           GH_TOKEN: ${{ secrets.FORGELIBRARY_SOURCE_READ_TOKEN }}
         run: |
           set -euo pipefail
-          vis=$(gh repo view Ainzuri12/forgelibrary --json visibility --jq '.visibility')
-          echo "Source repository visibility: $vis"
-          if [ "$vis" != "private" ]; then
+          if ! is_private=$(gh api repos/Ainzuri12/forgelibrary --jq '.private'); then
+            echo "Failed to query source repository visibility" >&2
+            exit 1
+          fi
+          echo "Source repository private: $is_private"
+          if [ "$is_private" != "true" ]; then
             echo "Source repository is not private" >&2
             exit 1
           fi
